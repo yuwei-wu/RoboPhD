@@ -157,6 +157,7 @@ Paper:
 - [ACD](https://parasollab.web.illinois.edu/research/ACD/)
 - [Autonomous Racing Literature](https://github.com/JohannesBetz/AutonomousRacing_Literature)
 - [PhD Bibliography on Optimal Control, Reinforcement Learning and Motion Planning](https://github.com/eleurent/phd-bibliography)
+- [BotsTest](https://botstest.com/) - [Reproducible manipulation experiment roadmap](https://botstest.com/roadmaps/research/reproducible-manipulation/) for defining tasks, setting baselines, and recording failure modes.
 
 2. Math
 - [The Art of Linear Algebra](https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra)
