@@ -553,7 +553,9 @@ Feedback & Optimal Control:
 
 Starting and finishing a PhD:
 
+- [The Illustrated Guide to a Ph.D., by Matt Might](https://matt.might.net/articles/phd-school-in-pictures/)
 - [A Survival Guide to a PhD](https://karpathy.github.io/2016/09/07/phd/)
+- [Ten Simple Rules for Graduate Students](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.0030229)
 - [Instructions to Ph.D. students by Prof.Dimitris Papadias](https://home.cse.ust.hk/~dimitris/Instructions%20for%20PhD%20Students.pdf)
 - [Some grad school advice](https://www.cs.cmu.edu/~nasmith/advice.html)
 - [Doing a Systems PhD](https://www.cl.cam.ac.uk/research/srg/netos/eurosys11dw/keynote/StevenHand.pdf)
@@ -579,6 +581,7 @@ Time management and lab meetings:
 Reading papers and choosing a problem:
 
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
+- [Ten Simple Rules for Writing a Literature Review](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1003149)
 - [How To Choose a Good Scientific Problem, by Uri Alon](https://www.weizmann.ac.il/mcb/alon/sites/mcb.UriAlon/files/uploads/nurturing/howtochoosegoodproblem.pdf)
 - [How to Look for Ideas in Computer Science Research](https://medium.com/digital-diplomacy/how-to-look-for-ideas-in-computer-science-research-7a3fa6f4696f)
 - [The differences between tinkering and research](https://togelius.blogspot.com/2016/04/the-differences-between-tinkering-and.html)
@@ -586,6 +589,7 @@ Reading papers and choosing a problem:
 
 Research habits and lessons:
 
+- [Advice to a Beginning Graduate Student, by Manuel Blum](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html)
 - [How to Do Research, from Foundations of Computer Vision](https://visionbook.mit.edu/how_to_do_research.html)
 - [Awesome tips for research](https://github.com/jbhuang0604/awesome-tips)
 - [Lessons from My First 8 Years of Research](https://tomsilver.github.io/blog/2024/lessons/)
@@ -598,7 +602,10 @@ Benchmarking and reproducibility:
 
 - [Towards Using Multiple Iterated, Reproduced, and Replicated Experiments with Robots (MIRRER) for Evaluation and Benchmarking](https://arxiv.org/abs/2408.04736)
 - [Ten Simple Rules for Reproducible Computational Research](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1003285)
+- [Good Enough Practices in Scientific Computing](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1005510)
+- [Improving Reproducibility in Machine Learning Research, including the ML Reproducibility Checklist](https://www.jmlr.org/papers/v22/20-303.html)
 - [Deep Reinforcement Learning that Matters](https://arxiv.org/abs/1709.06560)
+- [Deep Reinforcement Learning at the Edge of the Statistical Precipice](https://arxiv.org/abs/2108.13264)
 - [Incorrect Baseline Evaluations Call into Question Recent LLM-RL Claims](https://safe-lip-9a8.notion.site/Incorrect-Baseline-Evaluations-Call-into-Question-Recent-LLM-RL-Claims-2012f1fbf0ee8094ab8ded1953c15a37)
 
 Training and deploying models:
@@ -611,14 +618,19 @@ Training and deploying models:
 Papers and figures:
 
 - [How to Write a Great Research Paper, by Simon Peyton Jones](https://simon.peytonjones.org/great-research-paper/)
+- [Writing Guide, Zhuang Liu Lab at Princeton (AGI Entry)](https://agientry.com/en/opensource/zlab-princeton-internal%2Fwriting-guide) · [Original GitHub guide](https://github.com/zlab-princeton-internal/writing-guide)
+- [Tips for Writing Technical Papers, by Jennifer Widom](https://cs.stanford.edu/people/widom/paper-writing.html)
+- [Three Sins of Authors in Computer Science and Math, by Jonathan Richard Shewchuk](https://www.cs.cmu.edu/~jrs/sins.html)
 - [Ten simple rules for structuring papers](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 - [How to Write an Abstract](https://users.ece.cmu.edu/~koopman/essays/abstract.html)
 - [Science Research Writing: For Non-Native Speakers of English](https://redacaocientifica.weebly.com/uploads/6/0/2/2/60226751/science_writing_for_non-native_engish_speakers.pdf)
 - [How to Write Mathematics](https://entropiesschool.sciencesconf.org/data/How_to_Write_Mathematics.pdf)
 - [Ten Simple Rules for Better Figures](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1003833)
+- [Figure & Table Guide, Zhuang Liu Lab at Princeton](https://github.com/zlab-princeton-internal/figure-guide)
 
 Submission, peer review and rebuttals:
 
+- [Ten Simple Rules for Writing a Peer Review](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014359)
 - [Beating the odds for journal acceptance](https://www.science.org/doi/10.1126/sciadv.add9147)
 - [Novelty in Science: A guide to reviewers](https://medium.com/@black_51980/novelty-in-science-8f1fd1a0a143)
 - [Ten simple rules for writing a response to reviewers](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1005730)
@@ -637,6 +649,7 @@ Publication and citation trends:
 - [How to Give a Great Research Talk, by Simon Peyton Jones](https://simon.peytonjones.org/great-research-talk/)
 - [Maximize your research impact with storytelling](https://www.nature.com/articles/s41568-023-00616-z)
 - [Ten Simple Rules for a Good Poster Presentation](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.0030102)
+- [How to Create a Research Poster, NYU Libraries](https://guides.nyu.edu/POSTERS)
 - [Thirteen Rules for Giving a Really Bad Talk, by Bradley Efron](https://efron.ckirby.su.domains/other/2013ThirteenRules.pdf)
 - [How to Give a Bad Talk, by David A. Patterson](https://people.eecs.berkeley.edu/~pattrsn/talks/BadTalk.pdf)
 - [How to Give a Really Bad Math Talk, by Evgeny Shinder](https://www.ams.org/journals/notices/202503/rnoti-p271.pdf)
@@ -644,36 +657,55 @@ Publication and citation trends:
 ### Academic Careers & Funding
 
 <details>
-  <summary>Applications, grants and career development</summary>
+  <summary>Career planning, faculty applications, funding and lab leadership</summary>
 
-Postdoc and faculty applications:
+Career planning and choosing a postdoc:
 
+- [myIDP, AAAS / Science Careers: Career Planning for PhD Students and Postdocs](https://myidp.sciencecareers.org/)
+- [Research in Industry, University of Cambridge Careers Service](https://www.careers.cam.ac.uk/research-industry)
+- [Finding a Good Postdoc: Tips & Resources, MIT](https://capd.mit.edu/resources/finding-a-good-postdoc-tips-resources/)
 - [How do I choose a principal investigator for my next postdoc?](https://www.nature.com/articles/d41586-025-01493-2)
+
+Faculty applications, interviews and experiences:
+
+- [Computer Science Graduate Job and Interview Guide](https://csguides.github.io/grad-job-guide/)
+- [Advice for Landing a Faculty Position, by Jennifer Rexford](https://www.cs.princeton.edu/~jrex/faculty-advice.html)
 - [The Quick and Relatively Painless Guide to Your Academic Job Search](https://www.stat.purdue.edu/~doerge/BIOINFORM.D/SPRING15/Academic_Job_Search_Guide_v16.pdf)
 - [Tips for Computer Science Faculty Applications, by Yisong Yue](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
 - [Academic job market: how to maximize your chances, by Irina Gaynanova](https://irinagain.github.io/Resources/AcademicJobMarketAdviceIrina_v2.pdf)
+- [Writing a Research Statement, Carnegie Mellon University](https://www.cmu.edu/student-success/other-resources/resource-descriptions/research-statement.html)
+- [Teaching Philosophy Statement, Cornell Graduate School](https://gradschool.cornell.edu/career-and-professional-development/pathways-to-success/prepare-for-your-career/take-action/teaching-philosophy-statement/)
 - [How to be the #1 pick in an R1 faculty search](https://www.youtube.com/watch?v=gjXD5dwRnDU)
-
-Faculty job search experiences:
-
+- [Tenure-Track Faculty Job Offer Negotiation Guide, Princeton](https://careerdevelopment.princeton.edu/guides/internships-jobs/faculty-job-offer-negotiation)
 - [The Strategy Space, by Kira Goldner](https://www.kiragoldner.com/blog/index.html)
 - [Philip’s notes on the tenure-track assistant professor job search](https://xb00dx.github.io/files/guo-faculty-job-search.pdf)
 - [Thoughts from my Faculty Application Experience, by Ben Lengerich](https://benlengerich.medium.com/thoughts-from-my-faculty-application-experience-38f1a29c715e)
 - [My Faculty Application Experience, by Daniel Seita](https://danieltakeshi.github.io/2023/06/15/faculty-application)
 
-Grant proposals:
+Grants and funding:
 
+- [Ten Simple Rules for Getting Grants](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.0020012)
+- [Preparing Your Proposal, NSF](https://www.nsf.gov/funding/preparing-proposal)
+- [Proposal & Award Policies & Procedures Guide (PAPPG), NSF](https://www.nsf.gov/policies/pappg)
+- [NSF CAREER Proposal Workshop Series, UC Santa Barbara](https://www.research.ucsb.edu/sri/nsf-career-proposal-workshop-series)
 - [Writing an NSF Grant Proposal: A FirstTimer's Perspective](https://people.sc.fsu.edu/~jburkardt/classes/sc_2015/grants/grants_guo.pdf)
 - [AI for Grant Writing](https://github.com/eseckel/ai-for-grant-writing)
+- [NSF Foundational Research in Robotics (FRR), US](https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics)
+- [NSF Faculty Early Career Development Program (CAREER), US](https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program)
+- [NSF Award Search: Explore Funded Projects and Abstracts](https://www.nsf.gov/awardsearch/)
+- [Marie Skłodowska-Curie Actions Postdoctoral Fellowships, Europe and Global Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
+- [European Research Council Starting Grants, Europe](https://erc.europa.eu/apply-grant/starting-grant)
 
-Career development and lab leadership:
+Lab leadership and academic career development:
 
+- [Making the Right Moves: A Practical Guide to Scientific Management for Postdocs and New Faculty, BWF / HHMI](https://capd.mit.edu/resources/making-the-right-moves-a-practical-guide-to-scientific-management-for-postdocs-and-new-faculty-second-edition/)
+- [CRA Career Mentoring Workshop: Research, Teaching, Mentoring and Funding](https://cra.org/career-mentoring-workshop/)
 - [How to Have a Bad Career in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
+- [How to Build a Bad Research Center](https://cacm.acm.org/opinion/how-to-build-a-bad-research-center/)
 - [Early-career setback and future career impact](https://www.nature.com/articles/s41467-019-12189-3)
 - [Early coauthorship with top scientists predicts success in academic careers](https://www.nature.com/articles/s41467-019-13130-4)
 - [Inequality in Science: Who Becomes a Star?](https://www.nber.org/papers/w33063)
 - [Tenure and research trajectories](https://www.pnas.org/doi/10.1073/pnas.2500322122)
-- [How to Build a Bad Research Center](https://cacm.acm.org/opinion/how-to-build-a-bad-research-center/)
 - [Academia Next: The Futures of Higher Education](https://muse.jhu.edu/book/72236)
 
 </details>
@@ -693,6 +725,10 @@ Personal and project websites:
 - [awesome-portfolio-websites](https://github.com/smaranjitghose/awesome-portfolio-websites)
 
 ### Further Reading
+
+Research advice collections:
+
+- [Collected Advice on Research and Writing, curated by Mark Leone](https://www.cs.cmu.edu/afs/cs.cmu.edu/user/mleone/web/how-to.html)
 
 AI and control:
 
