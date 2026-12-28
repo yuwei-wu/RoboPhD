@@ -9,10 +9,10 @@ A curated collection of papers, seminars, courses, and technical resources for r
 - [Resources](#resources)
   - [Robotics](#robotics) · [Optimization](#optimization) · [Learning](#learning) · [Motion Planning & Control](#motion-planning--control) · [State Estimation & SLAM](#state-estimation--slam)
 - [Guidelines](#guidelines)
-  - [PhD Life](#phd-life--mentoring) · [Research Ideas](#research-ideas--methods) · [Experiments](#experiments--reproducibility) · [Writing & Publishing](#writing--publishing)
+  - [PhD Life](#phd-life--mentoring) · [Thesis](#thesis-proposal--defense) · [Research Ideas](#research-ideas--methods) · [Experiments](#experiments--reproducibility) · [Writing & Publishing](#writing--publishing)
   - [Talks & Posters](#talks--posters) · [Academic Careers](#academic-careers--funding) · [Templates](#templates) · [Further Reading](#further-reading)
 - [Robo Tools](#robo-tools)
-  - [Paper tools](#paper-tools) · [Plots](#plots) · [Simulations](#simulations) · [Benchmarks](#benchmarks) · [Datasets](#3-datasets)
+  - [Research Tools](#research-tools) · [Visualization](#visualization) · [Simulation & Benchmarks](#simulation--benchmarks) · [Datasets](#datasets)
 
 ## Workshops
 
@@ -401,6 +401,8 @@ Paper:
 
 - [Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://diffusion-policy.cs.columbia.edu/)
 - [robomimic: A Framework for Robot Learning from Demonstration](https://robomimic.github.io/)
+- [LeRobot](https://github.com/huggingface/lerobot)
+- [openpi](https://github.com/Physical-Intelligence/openpi)
 
 ### Motion Planning & Control
 
@@ -541,10 +543,14 @@ Feedback & Optimal Control:
 - [VINS-Fusion: An Optimization-based Multi-sensor State Estimator](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion)
 - [OpenVINS: A Platform for Visual-Inertial Navigation Research](https://github.com/rpng/open_vins)
 - [ORB-SLAM3: Visual, Visual-Inertial and Multi-Map SLAM](https://github.com/UZ-SLAMLab/ORB_SLAM3)
+- [KISS-ICP](https://github.com/PRBonn/kiss-icp)
+- [FAST-LIO2](https://github.com/hku-mars/FAST_LIO)
 
 #### 2. Calibration & Evaluation
 
 - [Kalibr: Visual-Inertial Calibration Toolbox](https://github.com/ethz-asl/kalibr)
+- [Kalibr IMU noise model](https://github.com/ethz-asl/kalibr/wiki/IMU-Noise-Model)
+- [Allan Variance ROS](https://github.com/ori-drs/allan_variance_ros)
 - [evo: Python Package for the Evaluation of Odometry and SLAM](https://github.com/MichaelGrupp/evo)
 
 ## Guidelines
@@ -563,6 +569,7 @@ Starting and finishing a PhD:
 
 Choosing a lab and working with your supervisor:
 
+- [PhD Advising Guide, Stanford Computer Science](https://www.cs.stanford.edu/phd-milestones-progress-guidelines/phd-advising-guide)
 - [Ten simple rules for choosing a PhD supervisor](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1009330)
 - [What makes PhD students happy? Good supervision](https://www.nature.com/articles/d41586-025-03416-7)
 - [How to handle a hands-off supervisor](https://kidger.site/thoughts/how-to-handle-a-hands-off-supervisor/)
@@ -575,6 +582,13 @@ Time management and lab meetings:
 - [How to manage your time as a researcher](https://www.nature.com/articles/d41586-022-04364-2)
 - [The nine-to-five PhD: mere myth or an achievable goal?](https://www.nature.com/articles/d41586-026-00509-9)
 - [Ten simple rules for productive lab meetings](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1008953)
+
+### Thesis Proposal & Defense
+
+- [PhD Thesis Proposals, MIT AeroAstro](https://mitcommlab.mit.edu/aeroastro/commkit/phd-thesis-proposals/)
+- [PhD Proposal Paper and Presentation, MIT Civil and Environmental Engineering](https://mitcommlab.mit.edu/cee/commkit/phd-proposal/)
+- [How to Write a Good (no, Great) PhD Dissertation, Carnegie Mellon University](https://www.cs.cmu.edu/~priya/ICSOC-PhDSymp-2006-dist.pdf)
+- [Thesis Defense, MIT](https://web.mit.edu/21.guide/th-defen.htm)
 
 ### Research Ideas & Methods
 
@@ -600,6 +614,11 @@ Research habits and lessons:
 
 Benchmarking and reproducibility:
 
+- [How to Benchmark Planners, OMPL](https://ompl.kavrakilab.org/benchmark.html)
+- [Evaluating Real-World Robot Manipulation Policies in Simulation](https://proceedings.mlr.press/v270/li25c.html)
+- [Empirical Design in Reinforcement Learning](https://arxiv.org/abs/2304.01315)
+- [rliable, Google Research](https://github.com/google-research/rliable)
+- [Ten Simple Rules for Effective Statistical Practice](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1004961)
 - [Towards Using Multiple Iterated, Reproduced, and Replicated Experiments with Robots (MIRRER) for Evaluation and Benchmarking](https://arxiv.org/abs/2408.04736)
 - [Ten Simple Rules for Reproducible Computational Research](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1003285)
 - [Good Enough Practices in Scientific Computing](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1005510)
@@ -607,6 +626,7 @@ Benchmarking and reproducibility:
 - [Deep Reinforcement Learning that Matters](https://arxiv.org/abs/1709.06560)
 - [Deep Reinforcement Learning at the Edge of the Statistical Precipice](https://arxiv.org/abs/2108.13264)
 - [Incorrect Baseline Evaluations Call into Question Recent LLM-RL Claims](https://safe-lip-9a8.notion.site/Incorrect-Baseline-Evaluations-Call-into-Question-Recent-LLM-RL-Claims-2012f1fbf0ee8094ab8ded1953c15a37)
+- [Writing READMEs for Research Data, Cornell Data Services](https://data.research.cornell.edu/data-management/sharing/readme/)
 
 Training and deploying models:
 
@@ -614,6 +634,12 @@ Training and deploying models:
 - [DeployableCoRL2023](https://www.youtube.com/@DeployableCoRL2023/videos)
 
 ### Writing & Publishing
+
+Collaboration and authorship:
+
+- [Ten Simple Rules for a Successful Collaboration](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.0030044)
+- [CRediT Contributor Roles, NISO](https://credit.niso.org/contributor-roles/)
+- [Ten Simple Rules for Collaboratively Writing a Multi-Authored Paper](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1006508)
 
 Papers and figures:
 
@@ -745,9 +771,7 @@ Mathematics and science:
 
 ## Robo Tools
 
-### 1. General
-
-#### Paper tools
+### Research Tools
 
 - [Visual arXiv](https://soarxiv.org/)
 - [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily)
@@ -756,11 +780,13 @@ Mathematics and science:
 - [arxiv_latex_cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 - [latex2arxiv: Submit to arXiv without the headache. One command cleans your project, catches rejection-causing errors, and walks you through the upload.](https://github.com/YuZh98/latex2arxiv)
 - [Predict Impact & Quality of Newborn Papers](https://huggingface.co/spaces/ssocean/Newborn_Article_Impact_Predict)
+- [Now I Get It! Scientific articles, explained.](https://nowigetit.us/)
+- [OpenHands: Code Less, Make More](https://github.com/All-Hands-AI/OpenHands)
+- [Quick C++ Benchmark](https://quick-bench.com/)
 
-#### Plots
+### Visualization
 
 - [Science Plots](https://github.com/garrettj403/SciencePlots)
-- [rosbag_fancy](https://github.com/xqms/rosbag_fancy)
 - [The Python Graph Gallery](https://python-graph-gallery.com/)
 - [Manim, designed for creating explanatory math videos.](https://github.com/3b1b/manim)
 - [TUEplots: Extend matplotlib for scientific publications](https://github.com/pnkraemer/tueplots)
@@ -769,15 +795,11 @@ Mathematics and science:
 - [Tools to Design or Visualize Architecture of Neural Network](https://github.com/ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network)
 - [Pretty figures](https://www.bsaver.io/misc/pretty-figures)
 - [Popular Color Palettes](https://coolors.co/palettes/popular/)
+- [rosbag_fancy](https://github.com/xqms/rosbag_fancy)
+- [PlotJuggler ROS plugins](https://github.com/PlotJuggler/plotjuggler-ros-plugins)
+- [Rosbags AnyReader](https://ternaris.gitlab.io/rosbags/topics/highlevel.html)
 
-#### Others
-
-- [OpenHands: Code Less, Make More](https://github.com/All-Hands-AI/OpenHands)
-- [Now I Get It! Scientific articles, explained.](https://nowigetit.us/)
-
-### 2. Simulations and Benchmarks
-
-#### Simulations
+### Simulation & Benchmarks
 
 - [Flightmare: An Open Flexible Quadrotor Simulator](https://github.com/uzh-rpg/flightmare)
 - [gym-pybullet-drones](https://github.com/learnsyslab/gym-pybullet-drones)
@@ -790,15 +812,12 @@ Mathematics and science:
 - [Webots](https://github.com/cyberbotics/webots)
 - [MuJoCo Physics](https://github.com/deepmind/mujoco)
 - [Unreal Engine](https://github.com/EpicGames/UnrealEngine)
-
-#### Benchmarks
-
+- [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO)
 - [AvoidBench: A high-fidelity vision-based obstacle avoidance benchmarking suite for multi-rotor](https://github.com/tudelft/AvoidBench)
 - [ToddlerBot: Open-Source ML-Compatible Humanoid Platform for Loco-Manipulation](https://toddlerbot.github.io/)
 - [kinodynamic-motion-planning-benchmark](https://github.com/IMRCLab/kinodynamic-motion-planning-benchmark)
-- [Quick C++ Benchmark](https://quick-bench.com/)
 
-### 3. Datasets
+### Datasets
 
 #### Drones
 
@@ -858,6 +877,11 @@ Mathematics and science:
   - Real and synthetic aerial and ground views across seasons and weather conditions, with bounding boxes, segmentation maps and background labels.
 
 </details>
+
+#### Robot Manipulation
+
+- [DROID](https://droid-dataset.github.io/)
+- [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment)
 
 ## Robotics Companies
 
