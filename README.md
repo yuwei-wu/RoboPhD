@@ -592,6 +592,16 @@ Time management and lab meetings:
 
 ### Research Ideas & Methods
 
+AI, scientific discovery, and research breakthroughs:
+
+- [I’m an AI professor – this is the breakthrough to watch in 2027](https://inews.co.uk/opinion/ai-professor-breakthrough-to-watch-2027-4959832)
+- [What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution](https://www.nature.com/articles/d41586-026-04069-w)
+- [Science in 2027: the discoveries to watch for in the coming year](https://www.nature.com/articles/d41586-026-03975-3)
+- [Advancing mathematics research with AI-driven formal proof search](https://spj.science.org/doi/10.1126/science.aej2213)
+- [AI for research mathematics has arrived](https://spj.science.org/doi/10.1126/science.ael6628)
+- [What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts)
+- [Agentic AI systems for scientific discovery](https://www.nature.com/articles/s43586-026-00534-y)
+
 Reading papers and choosing a problem:
 
 - [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
